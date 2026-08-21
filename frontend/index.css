@@ -1,0 +1,39 @@
+/* Module-specific only — shared list-group/field-row/button styling lives
+   in /assets/cockpit.css and bootstrap.min.css. */
+/* Unlike name/team (plain inputs, width:100% via Bootstrap's .form-control),
+   this is a wrapper div with no width of its own — flex-basis:auto falls
+   back to its small content-based size instead of matching its siblings.
+   Giving it width:100% here makes its "auto" basis behave the same as a
+   plain .form-control input, so equal flex-grow actually produces equal
+   widths (or, with a bumped flex-grow, an intentionally larger share). */
+#country-field {
+  width: 100%;
+}
+
+.player-name {
+  cursor: pointer;
+  font-weight: 600;
+}
+.player-name:hover {
+  color: var(--bs-primary);
+}
+.profile {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--bs-border-color);
+}
+.profile .record {
+  font-size: 0.85rem;
+  color: var(--bs-secondary-color);
+  margin-bottom: 0.4rem;
+}
+.profile-game {
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+}
+.character-usage {
+  list-style: none;
+  padding: 0;
+  margin: 0.2rem 0 0;
+  color: var(--bs-secondary-color);
+}

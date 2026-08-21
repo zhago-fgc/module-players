@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Players — Cockpit</title>
+    <link rel="stylesheet" href="/assets/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/cockpit.css" />
+    <link rel="stylesheet" href="index.css" />
+    <script src="/assets/theme.js"></script>
+    <script src="/assets/combobox.js"></script>
+  </head>
+  <body>
+    <div class="cockpit-page">
+      <h1>Players</h1>
+
+      <h2 class="mt-4" id="form-heading">Add a player</h2>
+      <form id="form" class="mb-4">
+        <div class="field-row mb-2">
+          <input id="name" class="form-control" placeholder="Player tag" required />
+          <input id="team" class="form-control" placeholder="Team (optional)" />
+          <div id="country-field" class="combobox">
+            <input id="country" class="form-control" placeholder="Country (optional)" autocomplete="off" />
+            <ul id="country-suggestions" class="combobox-suggestions hidden"></ul>
+          </div>
+        </div>
+        <div class="field-row mb-2">
+          <input id="aliases" class="form-control" placeholder="Other tags this player has used, comma-separated (optional)" />
+        </div>
+        <div class="field-row">
+          <button type="submit" id="submit-btn" class="btn btn-primary text-nowrap">Add</button>
+          <button type="button" id="cancel-btn" class="btn btn-outline-secondary text-nowrap hidden">
+            Cancel
+          </button>
+        </div>
+      </form>
+
+      <h2>Roster</h2>
+      <ul id="list" class="list-group"></ul>
+      <p id="empty-hint" class="text-body-secondary small mt-3" style="display: none">
+        No players saved yet — add one above.
+      </p>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
